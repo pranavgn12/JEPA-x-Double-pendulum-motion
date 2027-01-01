@@ -153,5 +153,3 @@ Some questions this project explores:
 - Runge–Kutta numerical integration  
 - Joint Embedding Predictive Architecture (JEPA)  
 **An exploration of whether a model can learn the behaviour of a chaotic physical system, rather than simply memorize its trajectories.**  
--    
-# JEPA-x-Double-pendulum-motion
